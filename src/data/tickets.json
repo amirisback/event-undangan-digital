@@ -1,0 +1,49 @@
+[
+  {
+    "id": "komunitas",
+    "name": "Gratis Komunitas",
+    "badge": "Akses Terbuka",
+    "price": 0,
+    "initialQuota": 150,
+    "bookedCount": 112,
+    "description": "Cocok untuk pengunjung umum yang ingin menjelajahi pameran UMKM dan menghadiri sesi keynote & talkshow utama.",
+    "benefits": [
+      "Akses area pameran 40+ UMKM selama 2 hari",
+      "Akses seluruh sesi Keynote & Talkshow Main Hall",
+      "E-Ticket digital & stiker edisi terbatas"
+    ],
+    "highlighted": false
+  },
+  {
+    "id": "reguler",
+    "name": "Reguler Festival",
+    "badge": "Paling Populer",
+    "price": 149000,
+    "initialQuota": 200,
+    "bookedCount": 134,
+    "description": "Pengalaman lengkap festival termasuk kursi prioritas panggung utama, e-sertifikat resmi, serta paket makan siang.",
+    "benefits": [
+      "Semua manfaat tiket Gratis Komunitas",
+      "Kursi prioritas area depan Main Hall Kartika",
+      "E-sertifikat peserta & rekaman ringkasan materi",
+      "Voucher konsumsi & tote bag kanvas TKK 2027"
+    ],
+    "highlighted": true
+  },
+  {
+    "id": "vip",
+    "name": "VIP Workshop Pass",
+    "badge": "Kursi Terbatas",
+    "price": 349000,
+    "initialQuota": 50,
+    "bookedCount": 38,
+    "description": "Akses penuh termasuk 2 kelas workshop praktik langsung bersama mentor, ruang lounge pembicara, dan konsultasi brand.",
+    "benefits": [
+      "Semua manfaat tiket Reguler Festival",
+      "Kursi terjamin di seluruh sesi Workshop Ruang Cendana",
+      "Klinik review portofolio/kemasan 1-on-1 (20 menit)",
+      "Akses lounge kopi & jejaring bersama pembicara"
+    ],
+    "highlighted": false
+  }
+]

@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "Temu Karya Kreatif 2027",
+    short_name: "TKK 2027",
+    description:
+      "Festival & Workshop Desain, Teknologi & UMKM Lokal di Jakarta — Undangan Digital, Rundown, RSVP & E-Ticket.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#fafaff",
+    theme_color: "#4338ca",
     icons: [
       {
         src: "/icon-192x192.png",

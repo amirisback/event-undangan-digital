@@ -1,0 +1,55 @@
+{
+  "id": "tkk-2027-jkt",
+  "name": "Temu Karya Kreatif 2027",
+  "edition": "Edisi ke-4 · Jakarta",
+  "tagline": "Festival & Workshop Desain, Teknologi & UMKM Lokal",
+  "description": "Ruang temu dua hari bagi desainer produk, pengembang teknologi, perajin, dan pemilik UMKM lokal untuk berbagi praktik nyata, menguji ide lewat workshop intensif, dan memamerkan karya orisinal Indonesia.",
+  "dateDisplay": "Sabtu–Minggu, 14–15 Agustus 2027",
+  "timeDisplay": "09.00–20.00 WIB",
+  "startIso": "2027-08-14T09:00:00+07:00",
+  "endIso": "2027-08-15T20:00:00+07:00",
+  "timezone": "Asia/Jakarta",
+  "organizer": "Kolektif Karya Nusantara",
+  "contactEmail": "halo@temukaryakreatif.id",
+  "contactPhone": "+62 812-2027-8810",
+  "venue": {
+    "name": "Balai Kartini & Galeri Kreatif Senayan",
+    "hall": "Main Hall Kartika & Ruang Workshop Cendana",
+    "streetAddress": "Jl. Jend. Gatot Subroto Kav. 37",
+    "locality": "Jakarta Selatan",
+    "region": "DKI Jakarta",
+    "postalCode": "12950",
+    "country": "ID",
+    "fullAddress": "Balai Kartini, Jl. Jend. Gatot Subroto Kav. 37, Kuningan Timur, Setiabudi, Jakarta Selatan, DKI Jakarta 12950",
+    "coordinates": {
+      "lat": -6.2355,
+      "lng": 106.8266
+    },
+    "googleMapsUrl": "https://maps.google.com/?q=-6.2355,106.8266",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=-6.2355,106.8266",
+    "openingHours": "Registrasi dibuka mulai 08.15 WIB · Pintu pameran tutup 20.00 WIB",
+    "transit": [
+      {
+        "mode": "TransJakarta",
+        "station": "Halte Denpasar / Gatot Subroto",
+        "duration": "4 menit jalan kaki"
+      },
+      {
+        "mode": "LRT Jabodebek",
+        "station": "Stasiun Kuningan",
+        "duration": "8 menit berkendara"
+      },
+      {
+        "mode": "MRT Jakarta",
+        "station": "Stasiun Istora Mandiri",
+        "duration": "12 menit berkendara"
+      }
+    ]
+  },
+  "highlights": [
+    { "value": "2 Hari", "label": "Festival & Workshop" },
+    { "value": "12 Sesi", "label": "Keynote & Praktik" },
+    { "value": "40+", "label": "Booth UMKM Terkurasi" },
+    { "value": "400", "label": "Kursi Terbatas" }
+  ]
+}

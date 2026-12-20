@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Potret ilustrasi Citra Larasati">
+  <defs>
+    <linearGradient id="sp5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9d174d"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sp5)"/>
+  <circle cx="88" cy="88" r="84" fill="#fde68a" fill-opacity="0.24"/>
+  <rect x="274" y="236" width="96" height="96" rx="48" fill="#4338ca" fill-opacity="0.28"/>
+  <!-- Hair bob -->
+  <path d="M126 184 C122 104, 278 104, 274 184 L268 264 C230 278, 170 278, 132 264 Z" fill="#1e1b4b"/>
+  <!-- Shoulders -->
+  <path d="M72 400 C88 308, 138 274, 200 274 C262 274, 312 308, 328 400 Z" fill="#eef2ff"/>
+  <path d="M148 278 L200 330 L252 278 L236 274 L200 308 L164 274 Z" fill="#4338ca"/>
+  <!-- Neck -->
+  <rect x="176" y="236" width="48" height="48" rx="16" fill="#f3c9a7"/>
+  <!-- Face -->
+  <ellipse cx="200" cy="184" rx="56" ry="64" fill="#f7d5b8"/>
+  <!-- Bangs -->
+  <path d="M146 168 C154 128, 246 128, 254 168 C236 150, 210 152, 184 150 C166 150, 154 158, 146 168 Z" fill="#1e1b4b"/>
+  <!-- Features -->
+  <circle cx="177" cy="186" r="4.5" fill="#1e1b4b"/>
+  <circle cx="223" cy="186" r="4.5" fill="#1e1b4b"/>
+  <path d="M182 214 Q200 227 218 214" stroke="#9d174d" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

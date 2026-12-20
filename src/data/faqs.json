@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-1",
+    "question": "Bagaimana cara check-in menggunakan E-Ticket digital?",
+    "answer": "Setelah RSVP berhasil, simpan tautan atau cetak PDF halaman E-Ticket Anda. Saat tiba di meja registrasi Balai Kartini, cukup tunjukkan kode QR visual beserta nama terdaftar kepada panitia."
+  },
+  {
+    "id": "faq-2",
+    "question": "Apakah undangan bisa dibagikan untuk rekan satu tim atau komunitas?",
+    "answer": "Bisa. Anda dapat membagikan tautan personal dengan parameter nama tamu atau mendaftarkan hingga 5 tiket sekaligus dalam satu formulir RSVP sesuai sisa kuota."
+  },
+  {
+    "id": "faq-3",
+    "question": "Apa perbedaan tiket Gratis Komunitas, Reguler, dan VIP Workshop?",
+    "answer": "Tiket Gratis membuka akses pameran dan panggung utama. Tiket Reguler menambahkan kursi prioritas, e-sertifikat, merchandise, dan voucher makan. Tiket VIP menambahkan akses kelas workshop praktik serta klinik 1-on-1."
+  },
+  {
+    "id": "faq-4",
+    "question": "Apakah peserta perlu membawa laptop untuk sesi workshop?",
+    "answer": "Untuk peserta VIP Workshop Pass yang mengikuti sesi 'Antarmuka Cepat & Offline-Ready' pada Hari 1, sangat disarankan membawa laptop pribadi beserta pengisi daya."
+  },
+  {
+    "id": "faq-5",
+    "question": "Bagaimana akses parkir dan transportasi umum menuju Balai Kartini?",
+    "answer": "Tersedia gedung parkir mobil dan motor di area Balai Kartini. Untuk menghindari kemacetan Jl. Gatot Subroto, Anda dapat menggunakan TransJakarta (Halte Denpasar), LRT Kuningan, atau MRT Istora Mandiri."
+  },
+  {
+    "id": "faq-6",
+    "question": "Apakah proses pembayaran tiket di website ini memotong saldo sungguhan?",
+    "answer": "Tidak. Website ini berjalan dalam mode simulasi undangan dan reservasi lokal (tersimpan di browser Anda), sehingga konfirmasi tiket berbayar tidak menarik dana sungguhan."
+  }
+]

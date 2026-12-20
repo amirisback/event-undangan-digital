@@ -1,0 +1,55 @@
+[
+  {
+    "id": "wish-1",
+    "name": "Aulia Rahmawati",
+    "status": "hadir",
+    "ticketTierName": "VIP Workshop Pass",
+    "guestCount": 1,
+    "message": "Sudah tidak sabar ikut klinik kemasan UMKM bersama Mas Dimas! Semoga makin banyak kolaborasi kreator tahun ini.",
+    "createdAt": "2026-12-10T09:15:00+07:00"
+  },
+  {
+    "id": "wish-2",
+    "name": "Fajar Setiawan",
+    "status": "hadir",
+    "ticketTierName": "Reguler Festival",
+    "guestCount": 2,
+    "message": "Datang berdua bareng tim desain dari Bandung. Sukses terus buat Temu Karya Kreatif 2027!",
+    "createdAt": "2026-12-12T14:30:00+07:00"
+  },
+  {
+    "id": "wish-3",
+    "name": "Maya Kusuma",
+    "status": "tidak_hadir",
+    "guestCount": 1,
+    "message": "Mohon maaf tahun ini bentrok jadwal pameran di Surabaya. Semoga acaranya lancar dan meriah!",
+    "createdAt": "2026-12-14T11:20:00+07:00"
+  },
+  {
+    "id": "wish-4",
+    "name": "Hendra Wijaya",
+    "status": "hadir",
+    "ticketTierName": "Gratis Komunitas",
+    "guestCount": 3,
+    "message": "Seru banget lihat daftar pembicaranya tahun ini. Sampai ketemu di Balai Kartini!",
+    "createdAt": "2026-12-15T16:45:00+07:00"
+  },
+  {
+    "id": "wish-5",
+    "name": "Tania Putri",
+    "status": "hadir",
+    "ticketTierName": "Reguler Festival",
+    "guestCount": 1,
+    "message": "Mencari inspirasi buat brand kerajinan kulit kami. Terima kasih undangannya!",
+    "createdAt": "2026-12-17T08:50:00+07:00"
+  },
+  {
+    "id": "wish-6",
+    "name": "Rizky Ramadhan",
+    "status": "hadir",
+    "ticketTierName": "VIP Workshop Pass",
+    "guestCount": 1,
+    "message": "Acara wajib tahunan buat upgrade skill UI dan kenalan sama komunitas lokal.",
+    "createdAt": "2026-12-18T19:10:00+07:00"
+  }
+]

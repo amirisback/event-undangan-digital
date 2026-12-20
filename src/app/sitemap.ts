@@ -1,16 +1,13 @@
 import type { MetadataRoute } from "next";
 import { seoConfig } from "@/lib/seo";
 
-// Add all your static routes here
-const staticRoutes = [
-  "", // Homepage
-];
+const staticRoutes = ["", "/rsvp", "/tiket/TKK-2027-DEMO"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return staticRoutes.map((route) => ({
     url: `${seoConfig.siteUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: route === "" ? "daily" : "weekly",
-    priority: route === "" ? 1 : 0.8,
+    priority: route === "" ? 1 : route === "/rsvp" ? 0.9 : 0.7,
   }));
 }

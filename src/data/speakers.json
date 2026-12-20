@@ -1,0 +1,68 @@
+[
+  {
+    "id": "spk-nadia",
+    "name": "Nadia Prameswari",
+    "role": "Head of Product Design",
+    "organization": "Rupa Studio Jakarta",
+    "topic": "Sistem Desain Adaptif untuk Produk Digital Multi-Brand",
+    "sessionTime": "Hari 1 · 10.00 WIB",
+    "bio": "Memimpin tim desain produk selama 9 tahun untuk aplikasi fintech dan commerce di Asia Tenggara dengan fokus aksesibilitas dan token semantik.",
+    "avatar": "/images/speaker-1.svg",
+    "track": "Keynote"
+  },
+  {
+    "id": "spk-raka",
+    "name": "Raka Mahendra",
+    "role": "Staff Frontend Engineer",
+    "organization": "SinyalWeb Labs",
+    "topic": "Merancang Antarmuka Cepat & Offline-Ready untuk Pengguna Mobile",
+    "sessionTime": "Hari 1 · 13.00 WIB",
+    "bio": "Praktisi performa web dan arsitektur aplikasi progresif (PWA) yang membantu startup lokal memangkas waktu muat di jaringan seluler.",
+    "avatar": "/images/speaker-2.svg",
+    "track": "Workshop"
+  },
+  {
+    "id": "spk-sekar",
+    "name": "Sekar Wulandari",
+    "role": "Pendiri & Direktur Kreatif",
+    "organization": "Kriya Tenun Loka",
+    "topic": "Membawa Cerita Kriya Nusantara ke Pasar Global Tanpa Kehilangan Akar",
+    "sessionTime": "Hari 1 · 15.15 WIB",
+    "bio": "Membangun brand tekstil dan perlengkapan rumah bersama 28 perajin lokal dari Jepara, Sumba, dan Tasikmalaya.",
+    "avatar": "/images/speaker-3.svg",
+    "track": "Talkshow"
+  },
+  {
+    "id": "spk-dimas",
+    "name": "Dimas Nugroho",
+    "role": "Lead Brand Strategist",
+    "organization": "Aksara Collective",
+    "topic": "Kemasan & Identitas Visual UMKM yang Menang di Rak Retail",
+    "sessionTime": "Hari 2 · 10.15 WIB",
+    "bio": "Berpengalaman menyusun ulang strategi identitas lebih dari 60 merek kuliner dan gaya hidup independen Indonesia.",
+    "avatar": "/images/speaker-4.svg",
+    "track": "Workshop"
+  },
+  {
+    "id": "spk-citra",
+    "name": "Citra Larasati",
+    "role": "Co-Founder",
+    "organization": "PasarTani Digital",
+    "topic": "Operasional E-Commerce & Loyalitas Pelanggan Berbasis Komunitas",
+    "sessionTime": "Hari 2 · 13.30 WIB",
+    "bio": "Mengelola ekosistem distribusi digital hasil panen dan produk olahan UMKM di Jabodetabek dan Bandung.",
+    "avatar": "/images/speaker-5.svg",
+    "track": "Talkshow"
+  },
+  {
+    "id": "spk-bagas",
+    "name": "Bagas Prakoso",
+    "role": "Principal Design Technologist",
+    "organization": "Karsa Interactive",
+    "topic": "Prototyping Interaktif: Menjembatani Ide Desain & Kode Produksi",
+    "sessionTime": "Hari 2 · 15.30 WIB",
+    "bio": "Aktif mengembangkan tooling kreatif, micro-interactions, dan workshop kolaborasi lintas disiplin bagi tim produk.",
+    "avatar": "/images/speaker-6.svg",
+    "track": "Keynote"
+  }
+]

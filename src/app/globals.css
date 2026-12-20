@@ -3,48 +3,56 @@
 @variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #09090b;
+  --background: #fafaff;
+  --foreground: #121226;
   --card: #ffffff;
-  --card-foreground: #09090b;
+  --card-foreground: #121226;
   --popover: #ffffff;
-  --popover-foreground: #09090b;
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
-  --destructive: #ef4444;
-  --destructive-foreground: #fafafa;
-  --border: #e4e4e7;
-  --input: #e4e4e7;
-  --ring: #18181b;
-  --radius: 0.5rem;
+  --popover-foreground: #121226;
+  --primary: #4338ca;
+  --primary-foreground: #ffffff;
+  --secondary: #eef2ff;
+  --secondary-foreground: #312e81;
+  --muted: #f1f0fb;
+  --muted-foreground: #52526b;
+  --accent: #fff1eb;
+  --accent-foreground: #9a3412;
+  --coral: #ea580c;
+  --coral-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --success: #059669;
+  --success-foreground: #ffffff;
+  --border: #e0e0f2;
+  --input: #d2d2eb;
+  --ring: #4338ca;
+  --radius: 0.75rem;
 }
 
 .dark {
-  --background: #09090b;
-  --foreground: #fafafa;
-  --card: #09090b;
-  --card-foreground: #fafafa;
-  --popover: #09090b;
-  --popover-foreground: #fafafa;
-  --primary: #fafafa;
-  --primary-foreground: #18181b;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --destructive: #7f1d1d;
-  --destructive-foreground: #fafafa;
-  --border: #27272a;
-  --input: #27272a;
-  --ring: #d4d4d8;
+  --background: #090914;
+  --foreground: #f4f4ff;
+  --card: #121224;
+  --card-foreground: #f4f4ff;
+  --popover: #121224;
+  --popover-foreground: #f4f4ff;
+  --primary: #818cf8;
+  --primary-foreground: #090914;
+  --secondary: #1b1b36;
+  --secondary-foreground: #e0e7ff;
+  --muted: #17172e;
+  --muted-foreground: #a6a6c7;
+  --accent: #2c1912;
+  --accent-foreground: #fdba74;
+  --coral: #fb923c;
+  --coral-foreground: #090914;
+  --destructive: #f87171;
+  --destructive-foreground: #090914;
+  --success: #34d399;
+  --success-foreground: #090914;
+  --border: #272748;
+  --input: #32325a;
+  --ring: #818cf8;
 }
 
 @theme inline {
@@ -62,8 +70,12 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-coral: var(--coral);
+  --color-coral-foreground: var(--coral-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -75,8 +87,92 @@
   --font-mono: var(--font-geist-mono);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Modern post-interaction form validation (:user-invalid / :user-valid) */
+.field-input:user-invalid {
+  border-color: var(--destructive);
+  background-color: color-mix(in srgb, var(--destructive) 6%, var(--card));
+}
+
+.field-input:user-valid {
+  border-color: var(--success);
+}
+
+.field-input:user-invalid + .field-error {
+  display: flex;
+}
+
+.field-error {
+  display: none;
+}
+
+/* Ticket subtle radial perforation mask */
+.ticket-notch-left,
+.ticket-notch-right {
+  position: relative;
+}
+
+.ticket-notch-left::before,
+.ticket-notch-right::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  transform: translateY(-50%);
+}
+
+.ticket-notch-left::before {
+  left: -13px;
+}
+
+.ticket-notch-right::after {
+  right: -13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #121226 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-card {
+    box-shadow: none !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  .ticket-notch-left::before,
+  .ticket-notch-right::after {
+    display: none !important;
+  }
 }

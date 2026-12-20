@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Potret ilustrasi Raka Mahendra">
+  <defs>
+    <linearGradient id="sp2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sp2)"/>
+  <rect x="44" y="54" width="120" height="120" rx="28" fill="#4338ca" fill-opacity="0.34"/>
+  <circle cx="330" cy="316" r="90" fill="#fde68a" fill-opacity="0.24"/>
+  <!-- Shoulders -->
+  <path d="M68 400 C82 304, 134 274, 200 274 C266 274, 318 304, 332 400 Z" fill="#1e1b4b"/>
+  <path d="M174 274 L200 318 L226 274 Z" fill="#818cf8"/>
+  <!-- Neck -->
+  <rect x="176" y="236" width="48" height="48" rx="16" fill="#dfb08a"/>
+  <!-- Ears -->
+  <circle cx="140" cy="186" r="14" fill="#dfb08a"/>
+  <circle cx="260" cy="186" r="14" fill="#dfb08a"/>
+  <!-- Face -->
+  <ellipse cx="200" cy="182" rx="58" ry="66" fill="#e8be9c"/>
+  <!-- Hair -->
+  <path d="M142 168 C142 108, 258 106, 258 168 C242 146, 212 138, 178 144 C158 148, 148 158, 142 168 Z" fill="#18181b"/>
+  <!-- Eyes & smile -->
+  <circle cx="176" cy="182" r="5" fill="#18181b"/>
+  <circle cx="224" cy="182" r="5" fill="#18181b"/>
+  <path d="M166 168 Q176 162 186 168" stroke="#18181b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M214 168 Q224 162 234 168" stroke="#18181b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M180 212 Q200 228 220 212" stroke="#7c2d12" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+</svg>

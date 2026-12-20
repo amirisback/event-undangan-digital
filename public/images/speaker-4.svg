@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Potret ilustrasi Dimas Nugroho">
+  <defs>
+    <linearGradient id="sp4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sp4)"/>
+  <circle cx="318" cy="112" r="92" fill="#818cf8" fill-opacity="0.28"/>
+  <rect x="44" y="254" width="90" height="90" rx="22" fill="#ea580c" fill-opacity="0.32"/>
+  <!-- Shoulders -->
+  <path d="M68 400 C82 308, 134 274, 200 274 C266 274, 318 308, 332 400 Z" fill="#f8fafc"/>
+  <path d="M168 274 L200 326 L232 274 Z" fill="#ea580c"/>
+  <!-- Neck -->
+  <rect x="176" y="236" width="48" height="48" rx="16" fill="#d9a57f"/>
+  <!-- Face -->
+  <ellipse cx="200" cy="182" rx="58" ry="66" fill="#e6b794"/>
+  <!-- Hair -->
+  <path d="M142 170 C138 112, 262 112, 258 170 C248 152, 224 146, 200 148 C172 146, 152 152, 142 170 Z" fill="#0f172a"/>
+  <!-- Round glasses -->
+  <g stroke="#0f172a" stroke-width="4" fill="none">
+    <circle cx="175" cy="182" r="16"/>
+    <circle cx="225" cy="182" r="16"/>
+    <line x1="191" y1="182" x2="209" y2="182"/>
+  </g>
+  <circle cx="175" cy="182" r="4" fill="#0f172a"/>
+  <circle cx="225" cy="182" r="4" fill="#0f172a"/>
+  <path d="M184 214 Q200 226 216 214" stroke="#7c2d12" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

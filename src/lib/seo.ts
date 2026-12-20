@@ -8,7 +8,7 @@ import { i18n } from "@/i18n/config";
 // Base URL for the site — update in .env for production (trailing slashes stripped)
 const rawSiteUrl = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
 const SITE_URL = rawSiteUrl.replace(/\/+$/, "");
-const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Amir App";
+const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Temu Karya Kreatif 2027";
 
 export const seoConfig = {
   siteUrl: SITE_URL,
@@ -60,7 +60,7 @@ export function generateOgMetadata({
     url: `${seoConfig.siteUrl}${cleanPath === "/" ? "" : cleanPath}`,
     images: images ?? [
       {
-        url: `${seoConfig.siteUrl}/og-image.png`,
+        url: `${seoConfig.siteUrl}/images/event-hero-banner.svg`,
         width: 1200,
         height: 630,
         alt: title,
@@ -85,7 +85,7 @@ export function generateTwitterMetadata({
     card: "summary_large_image",
     title,
     description,
-    images: images ?? [`${seoConfig.siteUrl}/og-image.png`],
+    images: images ?? [`${seoConfig.siteUrl}/images/event-hero-banner.svg`],
   };
 }
 
@@ -99,14 +99,6 @@ export function generateWebsiteJsonLd(locale: Locale): Record<string, unknown> {
     name: seoConfig.siteName,
     url: seoConfig.siteUrl,
     inLanguage: locale === "id" ? "id-ID" : "en-US",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${seoConfig.siteUrl}/search?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
   };
 }
 
@@ -120,6 +112,49 @@ export function generateOrganizationJsonLd(): Record<string, unknown> {
     name: seoConfig.siteName,
     url: seoConfig.siteUrl,
     logo: `${seoConfig.siteUrl}/icon-512x512.svg`,
+  };
+}
+
+/**
+ * Generate JSON-LD structured data for the Event
+ */
+export function generateEventJsonLd(params: {
+  name: string;
+  description: string;
+  startDate: string;
+  endDate: string;
+  venueName: string;
+  streetAddress: string;
+  locality: string;
+  postalCode: string;
+  country: string;
+}): Record<string, unknown> {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    name: params.name,
+    description: params.description,
+    startDate: params.startDate,
+    endDate: params.endDate,
+    eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+    eventStatus: "https://schema.org/EventScheduled",
+    image: [`${seoConfig.siteUrl}/images/event-hero-banner.svg`],
+    location: {
+      "@type": "Place",
+      name: params.venueName,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: params.streetAddress,
+        addressLocality: params.locality,
+        postalCode: params.postalCode,
+        addressCountry: params.country,
+      },
+    },
+    organizer: {
+      "@type": "Organization",
+      name: "Kolektif Karya Nusantara",
+      url: seoConfig.siteUrl,
+    },
   };
 }
 
