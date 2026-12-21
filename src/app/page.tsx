@@ -207,7 +207,7 @@ export default async function Home({ searchParams }: HomePageProps) {
               <div className="space-y-5 lg:col-span-5">
                 <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-md">
                   <Image
-                    src="/images/event-hero-banner.svg"
+                    src="/images/event-hero-banner.webp"
                     alt="Ilustrasi banner festival Temu Karya Kreatif 2027 Jakarta"
                     width={1200}
                     height={630}

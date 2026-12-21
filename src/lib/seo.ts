@@ -60,7 +60,7 @@ export function generateOgMetadata({
     url: `${seoConfig.siteUrl}${cleanPath === "/" ? "" : cleanPath}`,
     images: images ?? [
       {
-        url: `${seoConfig.siteUrl}/images/event-hero-banner.svg`,
+        url: `${seoConfig.siteUrl}/images/event-hero-banner.webp`,
         width: 1200,
         height: 630,
         alt: title,
@@ -85,7 +85,7 @@ export function generateTwitterMetadata({
     card: "summary_large_image",
     title,
     description,
-    images: images ?? [`${seoConfig.siteUrl}/images/event-hero-banner.svg`],
+    images: images ?? [`${seoConfig.siteUrl}/images/event-hero-banner.webp`],
   };
 }
 
@@ -138,7 +138,7 @@ export function generateEventJsonLd(params: {
     endDate: params.endDate,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: "https://schema.org/EventScheduled",
-    image: [`${seoConfig.siteUrl}/images/event-hero-banner.svg`],
+    image: [`${seoConfig.siteUrl}/images/event-hero-banner.webp`],
     location: {
       "@type": "Place",
       name: params.venueName,
